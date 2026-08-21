@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meridian",
+      "hasCanvas": false,
+      "bodyTextLen": 1601,
+      "bodyTextHash": "c8d3825d47e525830e31e183cbe16841dcc12920a972120b13d43ceb256f14de",
+      "bodyTextPrefix": "Meridian Dark Paper White Components Console MERIDIAN-STARTER-KI",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meridian",
+      "hasCanvas": false,
+      "bodyTextLen": 1565,
+      "bodyTextHash": "29b4b272a8ac3c71c3562bd9e131bb7e9adecc84943e7a5eabda8453f0b68d16",
+      "bodyTextPrefix": "Meridian MERIDIAN-STARTER-KIT Meridian A starter monorepo for cl",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

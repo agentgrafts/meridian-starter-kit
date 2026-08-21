@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["vite/client", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./apps/web/src/*"],
+      "@meridian/ui": ["./packages/ui/src/index.ts"],
+      "@meridian/ui/*": ["./packages/ui/src/*"],
+      "@meridian/shared": ["./packages/shared/src/index.ts"],
+      "@meridian/shared/*": ["./packages/shared/src/*"],
+      "@meridian/api": ["./apps/api/src/app.ts"]
+    }
+  },
+  "include": ["apps", "packages", "server"]
+}

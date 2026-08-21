@@ -1,0 +1,1 @@
+- Finalized agentgrafts-extract and agentgrafts-apply skills under /home/workdir/.grok/skills/ per AgentGrafts spec (功能级知识提取+打包复用+适配移植). Both validated. Extract: 1-round clarify ≤5 pts, project-context scan, write .grafts/<name>/GRAFT.md, ask for zip. Apply: discover/speculate grafts, adapt per GRAFT.md. [2026-08-20]

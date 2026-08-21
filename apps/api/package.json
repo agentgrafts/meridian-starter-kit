@@ -1,0 +1,13 @@
+{
+  "name": "@meridian/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/app.ts",
+  "exports": {
+    ".": "./src/app.ts"
+  },
+  "scripts": {
+    "dev": "node --experimental-strip-types src/index.ts"
+  }
+}
